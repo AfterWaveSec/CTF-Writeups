@@ -1,36 +1,49 @@
 <div align="center">
 
-# 🚩 CTF Writeups — AfterWaveSec
+# 🐳 DockerLabs Writeups — AfterWaveSec
 
-Repositorio personal con mis resoluciones, metodologías y notas técnicas de máquinas y retos de ciberseguridad.
+Repositorio personal con mis resoluciones paso a paso, metodologías y notas técnicas de máquinas de **DockerLabs**.
 
-![HackTheBox](https://shields.io)
-![TryHackMe](https://shields.io)
+![DockerLabs](https://shields.io)
 ![Kali Linux](https://shields.io)
+![Writeups](https://shields.io)
 
 </div>
 
 ---
 
-## 📂 Índice de Resoluciones
+## 📂 Índice de Máquinas Resueltas
 
-Aquí tienes el listado actualizado de retos y máquinas resueltas, ordenados por plataforma y categoría:
+Listado de laboratorios resueltos ordenados por dificultad y técnicas practicadas:
 
-| Plataforma | Máquina / Reto | Categoría / OS | Dificultad | Enlace |
-| :--- | :--- | :---: | :---: | :---: |
-| **HackTheBox** | *Nombre de la Máquina* | 🐧 Linux | 🟢 Fácil | [Ver Writeup](./HackTheBox/nombre-maquina/README.md) |
-| **TryHackMe** | *Nombre de la Sala* | 🪟 Windows | 🟡 Media | [Ver Writeup](./TryHackMe/nombre-sala/README.md) |
-| **CTF Evento** | *Nombre del Reto* | 🌐 Web | 🔴 Difícil | [Ver Writeup](./CTFs/nombre-reto/README.md) |
+| Máquina | Dificultad | Técnicas / Vulnerabilidades | Writeup |
+| :--- | :---: | :--- | :---: |
+| **Ejemplo: FirstHacking** | 🔵 Muy Fácil | `Fuerza bruta SSH`, `Sudoers` | [Ver Writeup](./Muy-Facil/FirstHacking/README.md) |
+| **Ejemplo: BreakMySSH** | 🟢 Fácil | `Enumeración Web`, `LFI`, `SUID` | [Ver Writeup](./Facil/BreakMySSH/README.md) |
+| **Ejemplo: ...** | 🟡 Media | `SQL Injection`, `Cronjob` | [Ver Writeup](./Media/NombreMaquina/README.md) |
+| **Ejemplo: ...** | 🔴 Difícil | `Buffer Overflow`, `Capabilities` | [Ver Writeup](./Dificil/NombreMaquina/README.md) |
 
 ---
 
-## 🛠️ Herramientas habituales
-Algunas de las herramientas que utilizo con frecuencia en mis auditorías y retos:
-* **Reconocimiento:** `nmap`, `gobuster`, `ffuf`, `whatweb`
-* **Explotación & Web:** `Burp Suite`, `sqlmap`, `metasploit`, `Python`
-* **Post-Explotación & Escalada:** `linpeas`, `winpeas`, `bloodhound`, `impacket`
+## 🗂️ Estructura del Repositorio
+
+```text
+CTF-Writeups/
+├── README.md
+├── Muy-Facil/
+├── Facil/
+├── Media/
+└── Dificil/
+```
+
+---
+
+## 🛠️ Arsenal y Herramientas
+* **Descubrimiento y Escaneo:** `arp-scan`, `nmap`, `gobuster`, `feroxbuster`, `whatweb`
+* **Explotación Web y Servicios:** `Burp Suite`, `sqlmap`, `hydra`, `netcat`, `Python`
+* **Escalada de Privilegios:** `linpeas`, `pspy64`, `GTFOBins`
 
 ---
 
 > [!NOTE]
-> **Aviso legal:** Todo el contenido publicado en este repositorio tiene fines exclusivamente educativos y se ha realizado en entornos controlados y autorizados.
+> **Aviso:** Todos los *writeups* publicados en este repositorio tienen fines exclusivamente educativos y de aprendizaje en ciberseguridad ética, realizados en entornos locales controlados de [DockerLabs](https://dockerlabs.es).
