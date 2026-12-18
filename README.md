@@ -47,4 +47,5 @@ Las resoluciones están organizadas arriba en carpetas según el nivel de dificu
 
 
 > [!NOTE]
-> **Aviso:** Todos los *writeups* publicados en este repositorio tienen fines exclusivamente educativos y de aprendizaje en ciberseguridad ética, realizados en entornos locales controlados.
+> **Aviso:**
+> Todos los *writeups* publicados en este repositorio tienen fines exclusivamente educativos y de aprendizaje en ciberseguridad ética, realizados en entornos locales controlados.
