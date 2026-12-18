@@ -22,7 +22,7 @@
 
 ¡Bienvenido a mi repositorio de **Writeups**! 👋
 
-Soy **Jaime (`AfterWaveSec`)** y este es mi cuaderno de bitácora público donde documento paso a paso las máquinas y retos que voy resolviendo en **[DockerLabs](https://dockerlabs.es)**.
+Cuaderno de bitácora público donde documento paso a paso las máquinas y retos que voy resolviendo en distintas Web de practicas.
 
 El objetivo de este proyecto es doble:
 * **Consolidar lo aprendido:** Explicar cada vulnerabilidad y vector de ataque de forma clara y estructurada.
@@ -45,8 +45,6 @@ Las resoluciones están organizadas arriba en carpetas según el nivel de dificu
 
 > *"La mejor forma de aprender seguridad ofensiva es romper, entender por qué se rompe y documentarlo."*
 
-<br/>
 
-<sub>⚠️ Todo el contenido de este repositorio tiene fines estrictamente educativos y se realiza en entornos controlados.</sub>
-
-</div>
+> [!NOTE]
+> **Aviso:** Todos los *writeups* publicados en este repositorio tienen fines exclusivamente educativos y de aprendizaje en ciberseguridad ética, realizados en entornos locales controlados.
