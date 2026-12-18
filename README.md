@@ -2,7 +2,7 @@
 
 <img src="./banner.png" alt="AfterWaveSec Banner" width="100%"/>
 
-# 🐳 DockerLabs Writeups — AfterWaveSec
+# Writeups — AfterWaveSec
 
 *Cuaderno de bitácora y resoluciones paso a paso de máquinas y retos de ciberseguridad.*
 
@@ -10,11 +10,9 @@
 
 ---
 
-### 🎯 Sobre este espacio
+### 🎯 ¡Bienvenido a mi repositorio de **Writeups**! 👋
 
-¡Bienvenido a mi repositorio de **Writeups**! 👋
-
-Soy **Jaime (`AfterWaveSec`)** y aquí documento las máquinas que voy resolviendo en **[DockerLabs](https://dockerlabs.es)**.
+Aquí documento las máquinas que voy resolviendo.
 
 * **Consolidar lo aprendido:** Explicar cada vulnerabilidad y vector de ataque de forma clara.
 * **Compartir conocimiento:** Ayudar a otros estudiantes que estén resolviendo estas máquinas.
