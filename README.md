@@ -1,18 +1,10 @@
 <div align="center">
 
-<!-- Banner superior animado tipo terminal -->
-<img src="https://vercel.app" width="100%"/>
+<img src="./banner.png" alt="AfterWaveSec Banner" width="100%"/>
 
-<!-- Texto animado escribiéndose solo -->
-<a href="https://git.io">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</a>
+# 🐳 DockerLabs Writeups — AfterWaveSec
 
-<br/>
-
-![DockerLabs](https://shields.io)
-![Kali Linux](https://shields.io)
-![Status](https://shields.io)
+*Cuaderno de bitácora y resoluciones paso a paso de máquinas y retos de ciberseguridad.*
 
 </div>
 
@@ -22,27 +14,23 @@
 
 ¡Bienvenido a mi repositorio de **Writeups**! 👋
 
-Cuaderno de bitácora público donde documento paso a paso las máquinas y retos que voy resolviendo en distintas Web de practicas.
+Soy **Jaime (`AfterWaveSec`)** y aquí documento las máquinas que voy resolviendo en **[DockerLabs](https://dockerlabs.es)**.
 
-El objetivo de este proyecto es doble:
-* **Consolidar lo aprendido:** Explicar cada vulnerabilidad y vector de ataque de forma clara y estructurada.
-* **Compartir conocimiento:** Ayudar a otros estudiantes de ciberseguridad que estén atascados en alguna máquina o buscando nuevas metodologías.
+* **Consolidar lo aprendido:** Explicar cada vulnerabilidad y vector de ataque de forma clara.
+* **Compartir conocimiento:** Ayudar a otros estudiantes que estén resolviendo estas máquinas.
 
 ---
 
 ### 🧭 ¿Cómo navegar por el repositorio?
 
-Las resoluciones están organizadas arriba en carpetas según el nivel de dificultad de la plataforma:
-
 * 🔵 **`Muy-Facil/`** — Primeros pasos, enumeración básica y vectores directos.
-* 🟢 **`Facil/`** — Explotación web inicial, análisis de servicios y escalada de privilegios clásica.
-* 🟡 **`Media/`** — Encadenamiento de vulnerabilidades, *pivoting* y enumeración profunda.
-* 🔴 **`Dificil/`** — Escenarios complejos, explotación avanzada y técnicas fuera de lo común.
+* 🟢 **`Facil/`** — Explotación web inicial, análisis de servicios y escalada clásica.
+* 🟡 **`Media/`** — Encadenamiento de vulnerabilidades y enumeración profunda.
+* 🔴 **`Dificil/`** — Escenarios complejos y explotación avanzada.
 
 ---
 
 > *"La mejor forma de aprender seguridad ofensiva es romper, entender por qué se rompe y documentarlo."*
 
 > [!NOTE]
-> **Aviso:** Todos los *writeups* publicados en este repositorio tienen fines exclusivamente educativos y de aprendizaje en ciberseguridad ética, realizados en entornos locales controlados.
-
+> **Aviso:** Todo el contenido publicado en este repositorio tiene fines exclusivamente educativos y se realiza en entornos locales controlados.
